@@ -1,0 +1,90 @@
+* {
+  margin: 0%;
+}
+
+body {
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+.container-topo {
+  background-color: #00cad1;
+  max-width: 1024px;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.topo-links {
+  height: auto;
+  width: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 400px;
+}
+
+.topo-links img {
+  height: 30px;
+  margin-left: 15px;
+  margin-top: 5px;
+}
+
+.links-topo {
+  justify-content: space-evenly;
+  margin-left: 15px;
+  padding: 10px;
+}
+
+.links-topo a {
+  text-decoration: none;
+  color: white;
+}
+
+.links-topo a:hover {
+  color: black;
+}
+
+.conteudo-container {
+  width: 100%;
+  height: 100vh;
+  background-position: center;
+  background-size: cover;
+  background-image: url(./assets/recepcao2.jpg);
+}
+
+.container-texto {
+  max-width: 1024px;
+}
+
+.conteudo-container p {
+  color: white;
+  text-transform: uppercase;
+  margin-left: 6%;
+}
+
+.sobre-container {
+  max-width: 1024px;
+  text-align: center;
+}
+
+.sobre-conteudo {
+  flex-direction: column;
+  margin-left: 20px;
+}
+
+.container-especialidades {
+  display: flex;
+  max-width: 1024px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.container-especialidades {
+  box-shadow: offset 0px 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+.footer-container {
+  max-width: 1024px;
+}
+
+/*
+*/
